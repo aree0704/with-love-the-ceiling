@@ -4,7 +4,7 @@ import os
 import sys
 from pathlib import Path
 
-LINE = "Please microwave your lovely fish only when a meeting runs over. Nothing else has ever ended one."
+LINE = "If you're microwaving fish, please tell us. Yesterday eleven people each quietly thought it was them."
 LIMIT = 160
 
 
@@ -16,6 +16,14 @@ def checked(line: str) -> str:
         raise SystemExit(f"the line has {len(line)} characters, the limit is {LIMIT}")
     if line.splitlines() != [line]:
         raise SystemExit("the entry must be exactly one line")
+    if not line.isprintable():
+        raise SystemExit("the line holds a control character")
+    if line != " ".join(line.split()):
+        raise SystemExit("the line has a stray or doubled space")
+    if not line.endswith("."):
+        raise SystemExit("the line must end with a full stop")
+    if "please" not in line.lower():
+        raise SystemExit("a polite rule says please")
     return line
 
 

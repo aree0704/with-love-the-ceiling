@@ -40,12 +40,12 @@ def main() -> None:
 
 
 def check_shortlist(entry: str) -> None:
-    """The ten lines in NOTES.md all fit, and the first one is the entry."""
+    """The ten lines in NOTES.md all fit, and the entry is one of them."""
     notes = (ROOT / "NOTES.md").read_text(encoding="utf-8")
     section = notes.split("## Shortlist\n", 1)[1].split("\n## ", 1)[0]
     lines = [row.split(". ", 1)[1] for row in section.splitlines() if row[:1].isdigit()]
     assert len(lines) == 10, f"{len(lines)} lines in the shortlist"
-    assert lines[0] == entry, "the first of the shortlist is not the entry"
+    assert entry in lines, "the entry is not in the shortlist"
     assert all(len(line) <= 160 and line.isascii() for line in lines), "a line does not fit"
     print("ok: shortlist lengths", [len(line) for line in lines])
 

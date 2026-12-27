@@ -306,7 +306,32 @@ Again, F against H with both changes: F1 / F1. F has the larger second surprise 
 
 Line 9 is a new wording of 28e: the cake alone tells of a leaving party, so the card is not needed.
 
-## Why the first
+## Revision 2: what the readers said
+
+The entrant's planning assistant showed the ten lines and two stand-ins to six blind readers, each in another order. Mean places, of twelve: number 7 "when everyone got here" 1.8; number 8, the fish nobody announced, 2.3; my first line, the meeting, 6.8 and sixth. The plain ceiling line came last.
+
+In a second round six new readers compared five rewordings of number 7 with numbers 8 and 2. Number 8 came first (mean 1.8, three of six put it first), number 2 second (2.5). The five rewordings shared one joke and so took votes from each other, which means this round does not show that number 7 is weak. Number 8 was in the first two both times and names a grievance from the brief.
+
+Why my first line probably lost (my guess; the readers' reasons were not passed on to me): it is a joke about meetings that happens to use a fish, and the reader has to supply that the smell empties the room. In number 8 the reader is caught: everybody has once wondered whether it was them.
+
+### The new line, word by word
+
+Base: "If you're microwaving fish, please tell us. Yesterday eleven people each quietly thought it was them."
+
+By the criteria in order: (1) rule for the microwave, (2) funny, (3) warm, (4) grievance, (5) crisp. All versions are level on 1 and 4.
+
+| change | what it gains | what it costs | better |
+|---|---|---|---|
+| without "each" | five letters, smoother aloud | "them" can now mean some other people, or the eleven as a group; the laugh needs each person alone with the doubt | base, by 1 |
+| without "quietly" | shorter | the embarrassment, which is the joke, and some kindness | base, by 2 |
+| without "Yesterday" | shorter | the flat report of a fact | base, by 1 |
+| "the smell was them" for "it was them" | nothing left to supply | names what the reader enjoys working out in no time; heavier last words | base, by 1 |
+| "eleven of us ... it was us" | the writer is one of them | "us" three times in one sign | base, by 1 |
+| "please say so" for "please tell us" | none | loses who is asking | base, by 1 |
+
+Kept as it is. It is also the wording the readers saw, so their result applies to it and not to a cousin. In five words: everyone secretly blamed their own smell.
+
+## Why the meeting line was first before the readers saw it
 
 It is a real rule about a microwave and about the best known grievance of all. The turn is that the fish is not forbidden but put to work, and the last five words make the meeting, not the fish, the thing everyone hates. Nobody is blamed. In five words: fish smell finally ends meetings.
 
